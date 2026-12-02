@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# These packs may be embedded in the game but cannot be redistributed separately.
+assets/
+
+# Keep Graphify exports; omit local indexes, caches, and machine-specific sidecars.
+graphify-out/.graphify*
+graphify-out/cache/
+graphify-out/manifest.json
